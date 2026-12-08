@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Birthday Surprise</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Opening screen -->
+    <section class="intro" id="intro">
+
+        <p class="small-heading">A SPECIAL CELEBRATION</p>
+
+        <h1>A Special Day</h1>
+
+        <p>Something beautiful is waiting for you...</p>
+
+        <button id="enterBtn">
+            ENTER THE CELEBRATION ✨
+        </button>
+
+    </section>
+
+
+    <!-- Birthday celebration -->
+    <main id="mainContent">
+
+        <header>
+
+            <p class="small-heading">A CELEBRATION OF YOU</p>
+
+            <h1>Happy Birthday</h1>
+
+            <h2 id="personName">Someone Special ❤️</h2>
+
+            <p>
+                Today, the world celebrates someone wonderful.
+            </p>
+
+        </header>
+
+
+        <!-- Birthday cake -->
+        <section class="cake-section">
+
+
+<div class="cake-scene">
+    <div class="cake">
+
+        <!-- CANDLES -->
+        <div class="cake-top">
+            <div class="candle candle-one">
+                <div class="flame"></div>
+            </div>
+
+            <div class="candle candle-two">
+                <div class="flame"></div>
+            </div>
+
+            <div class="candle candle-three">
+                <div class="flame"></div>
+            </div>
+        </div>
+
+        <!-- CAKE LAYERS -->
+        <div class="cake-layer layer-one"></div>
+        <div class="cake-layer layer-two"></div>
+        <div class="cake-layer layer-three"></div>
+
+        <!-- CAKE PLATE -->
+        <div class="cake-plate"></div>
+
+    </div>
+</div>
+
+<!-- MAKE A WISH BUTTON -->
+<button id="wishBtn" class="wish-btn">
+    MAKE A WISH ✨
+</button>
+
+<p id="wishMessage"></p>
+
+
+
+
+<!-- BIRTHDAY SURPRISE GIFT -->
+
+
+<!-- BIRTHDAY SURPRISE GIFT -->
+
+<div class="gift-section">
+
+    <h2>A Little Surprise For You</h2>
+
+    <div class="gift-box" id="giftBox">
+
+        <div class="gift-surprise">❤️</div>
+
+        <div class="gift-lid"></div>
+
+        <div class="gift-ribbon"></div>
+
+        <div class="gift-body">
+            <div class="gift-ribbon-vertical"></div>
+        </div>
+
+    </div>
+
+    <button id="openGiftBtn" class="wish-btn">
+        OPEN YOUR GIFT 🎁
+    </button>
+
+    <p id="giftMessage" class="gift-message">
+        You deserve all the happiness in the world! ❤️
+    </p>
+
+</div>
+
+
+
+
+            <p>Make a wish and let your dreams shine ✨</p>
+
+        </section>
+
+
+        <!-- Birthday wishes -->
+        <section class="message">
+
+            <h2>A Wish From The Heart</h2>
+
+            <p>
+                May your life be filled with happiness,
+                success, beautiful moments and endless smiles.
+            </p>
+
+            <button id="surpriseBtn">
+                UNLOCK YOUR SURPRISE 🎁
+            </button>
+
+        </section>
+
+
+        <!-- Hidden birthday letter -->
+        <section id="surpriseBox">
+
+            <h2>A Little Something For You ❤️</h2>
+
+            <p id="typedMessage"></p>
+
+        </section>
+
+
+        <!-- Music -->
+        <button id="musicBtn">
+            ♫ Play Music
+        </button>
+
+        <audio id="birthdayMusic" loop>
+            <source src="assets/birthday-music.mp3" type="audio/mpeg">
+        </audio>
+
+
+    </main>
+
+
+    <canvas id="fireworks"></canvas>
+    <canvas id="confetti"></canvas>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
