@@ -6,6 +6,27 @@
 
 // HTML ELEMENTS
 const enterBtn = document.getElementById("enterBtn");
+// ========================================
+// ALL SOUND EFFECTS
+// ========================================
+
+const introSound = new Audio("sounds/intro.mp3.wav");
+const fireworksSound = new Audio("sounds/fireworks.mp3.wav");
+const cakeSound = new Audio("sounds/cake.mp3.wav");
+const giftSound = new Audio("sounds/gift.mp3.wav");
+const surpriseSound = new Audio("sounds/surprise.mp3.wav");
+const wishSound = new Audio("sounds/wish.mp3.wav");
+const backgroundSound = new Audio("sounds/background.mp3.wav");
+
+// Volume settings
+introSound.volume = 0.2;
+fireworksSound.volume = 0.1;
+cakeSound.volume = 0.7;
+giftSound.volume = 0.7;
+surpriseSound.volume = 0.6;
+wishSound.volume = 0.7;
+backgroundSound.volume = 0.9;
+backgroundSound.loop = true;
 const intro = document.getElementById("intro");
 const mainContent = document.getElementById("mainContent");
 
@@ -21,6 +42,10 @@ const birthdayMusic = document.getElementById("birthdayMusic");
 // ========================================
 
 enterBtn.addEventListener("click", () => {
+    introSound.currentTime = 0;
+introSound.play().catch(error => {
+    console.log("Intro sound could not play:", error);
+});
     intro.style.display = "none";
     mainContent.classList.add("show");
 
@@ -47,6 +72,10 @@ resizeCanvas();
 window.addEventListener("resize", resizeCanvas);
 
 function launchFirework() {
+    fireworksSound.currentTime = 0;
+fireworksSound.play().catch(error => {
+    console.log("Fireworks sound error:", error);
+});
     const x = Math.random() * fireCanvas.width;
     const y = Math.random() * fireCanvas.height * 0.55 + 40;
 
@@ -237,10 +266,13 @@ May this year become one of the most unforgettable chapters of your life. ✨`;
 let messageStarted = false;
 
 surpriseBtn.addEventListener("click", () => {
+
     if (messageStarted) return;
 
     messageStarted = true;
     surpriseBox.classList.add("visible");
+    surpriseSound.currentTime = 0;
+surpriseSound.play().catch(error => console.log(error));
 
     typedMessage.textContent = "";
 
@@ -265,18 +297,27 @@ surpriseBtn.addEventListener("click", () => {
 // 5. BACKGROUND MUSIC
 // ========================================
 
+// ========================================
+// BACKGROUND MUSIC
+// ========================================
+
 musicBtn.addEventListener("click", () => {
-    if (birthdayMusic.paused) {
-        birthdayMusic.play()
+
+    if (backgroundSound.paused) {
+
+        backgroundSound.play()
             .then(() => {
                 musicBtn.textContent = "Pause Music";
             })
-            .catch(() => {
-                alert("Please check your music file.");
+            .catch(error => {
+                console.log("Music error:", error);
             });
+
     } else {
-        birthdayMusic.pause();
+
+        backgroundSound.pause();
         musicBtn.textContent = "Play Music";
+
     }
 });
 
@@ -288,6 +329,10 @@ const wishBtn = document.getElementById("wishBtn");
 const wishMessage = document.getElementById("wishMessage");
 
 wishBtn.addEventListener("click", () => {
+        cakeSound.currentTime = 0;
+    cakeSound.play().catch(error => {
+        console.log("Cake sound error:", error);
+    });
 
     const flames = document.querySelectorAll(".flame");
 
@@ -313,6 +358,8 @@ const openGiftBtn = document.getElementById("openGiftBtn");
 const giftMessage = document.getElementById("giftMessage");
 
 openGiftBtn.addEventListener("click", () => {
+giftSound.currentTime = 0;
+giftSound.play().catch(error => console.log(error));
 
     giftBox.classList.add("open");
 
