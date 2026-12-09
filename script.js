@@ -19,8 +19,8 @@ const wishSound = new Audio("./wish.mp3.wav");
 const backgroundSound = new Audio("./background.mp3.mp3");
 
 // Volume settings
-introSound.volume = 0.7;
-fireworksSound.volume = 0.3;
+introSound.volume = 0.3;
+fireworksSound.volume = 0.1;
 cakeSound.volume = 0.7;
 giftSound.volume = 0.7;
 surpriseSound.volume = 0.7;
