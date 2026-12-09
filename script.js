@@ -16,7 +16,7 @@ const cakeSound = new Audio("sounds/cake.mp3.wav");
 const giftSound = new Audio("sounds/gift.mp3.wav");
 const surpriseSound = new Audio("sounds/surprise.mp3.wav");
 const wishSound = new Audio("sounds/wish.mp3.wav");
-const backgroundSound = new Audio("sounds/background.mp3.wav");
+const backgroundSound = new Audio("sounds/background.mp3.mp3");
 
 // Volume settings
 introSound.volume = 0.2;
@@ -25,7 +25,7 @@ cakeSound.volume = 0.7;
 giftSound.volume = 0.7;
 surpriseSound.volume = 0.6;
 wishSound.volume = 0.7;
-backgroundSound.volume = 0.9;
+backgroundSound.volume = 0.7;
 backgroundSound.loop = true;
 const intro = document.getElementById("intro");
 const mainContent = document.getElementById("mainContent");
