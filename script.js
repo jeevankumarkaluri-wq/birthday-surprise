@@ -10,22 +10,23 @@ const enterBtn = document.getElementById("enterBtn");
 // ALL SOUND EFFECTS
 // ========================================
 
-const introSound = new Audio("sounds/intro.mp3.wav");
-const fireworksSound = new Audio("sounds/fireworks.mp3.wav");
-const cakeSound = new Audio("sounds/cake.mp3.wav");
-const giftSound = new Audio("sounds/gift.mp3.wav");
-const surpriseSound = new Audio("sounds/surprise.mp3.wav");
-const wishSound = new Audio("sounds/wish.mp3.wav");
-const backgroundSound = new Audio("sounds/background.mp3.mp3");
+const introSound = new Audio("./intro.mp3.wav");
+const fireworksSound = new Audio("./fireworks.mp3.wav");
+const cakeSound = new Audio("./cake.mp3.wav");
+const giftSound = new Audio("./gift.mp3.wav");
+const surpriseSound = new Audio("./suprise.mp3.wav");
+const wishSound = new Audio("./wish.mp3.wav");
+const backgroundSound = new Audio("./background.mp3.mp3");
 
 // Volume settings
-introSound.volume = 0.2;
-fireworksSound.volume = 0.1;
+introSound.volume = 0.7;
+fireworksSound.volume = 0.3;
 cakeSound.volume = 0.7;
 giftSound.volume = 0.7;
-surpriseSound.volume = 0.6;
+surpriseSound.volume = 0.7;
 wishSound.volume = 0.7;
-backgroundSound.volume = 0.7;
+backgroundSound.volume = 0.3;
+
 backgroundSound.loop = true;
 const intro = document.getElementById("intro");
 const mainContent = document.getElementById("mainContent");
